@@ -15,3 +15,8 @@
 pub mod trust_score;
 
 pub use trust_score::*;
+
+/// A badge that the PeerBadge app issued, for the tests of crates that verify
+/// badges. Public material only.
+#[doc(hidden)]
+pub const APP_ISSUED_VECTOR: &str = include_str!("../fixtures/app-issued-vector.json");

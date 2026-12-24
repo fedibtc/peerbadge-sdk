@@ -21,7 +21,7 @@ use peerbadge_schemas::{
 use serde::{Deserialize, Serialize};
 
 const FIXTURE: &str = include_str!("../fixtures/trust-score-v1.json");
-const APP_ISSUED_FIXTURE: &str = include_str!("../fixtures/app-issued-vector.json");
+const APP_ISSUED_FIXTURE: &str = peerbadge_schemas::APP_ISSUED_VECTOR;
 const FIXTURE_TRUST_LEVEL: u64 = 9;
 const FIXTURE_ISSUED_AT: u64 = 1_754_784_000; // 2025-08-10T00:00:00Z, fixed
 const FIXTURE_SUBJECT_HEX: &str =
