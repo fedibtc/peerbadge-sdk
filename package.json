@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.10",
-    "@vitest/browser-playwright": "^4.1.11",
+    "@vitest/browser-playwright": "^4.1.12",
     "esbuild": "^0.28.2",
     "mermaid": "^11.17.1",
     "playwright": "^1.62.1",
@@ -57,9 +57,9 @@
     "typedoc": "^0.28.20",
     "typedoc-theme-oxide": "^0.3.0",
     "typescript": "^5.9.3",
-    "vite": "^8.2.2",
+    "vite": "^8.4.5",
     "vite-plugin-top-level-await": "^1.6.0",
     "vite-plugin-wasm": "^3.6.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   }
 }
