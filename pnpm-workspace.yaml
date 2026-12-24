@@ -6,3 +6,5 @@
 allowBuilds:
   '@swc/core': false
   esbuild: false
+overrides:
+  uuid@10: '>=11.1.1'
