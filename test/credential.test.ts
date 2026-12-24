@@ -9,7 +9,7 @@ import { createTestIssuer } from "./fixtures.js";
 
 const otherIssuerId = "22".repeat(32);
 const wrongIssuanceKey =
-  "MIGeMA0GCSqGSIb3DQEBAQUAA4GMADCBiAKBgHqlcEXhOsb7YTTOFty0DtofgEZMxIXHDGgfjef6dL7wNZ6EBqknxMfT3s40XP32uKbuen2AzFSOC_ml41YiiZSkMh-PLyrmo9LxtpCDh2SIzRDPFb9PiCMmC0uDtebIh6wffxYon4OGlQghC0cE_GavsswisZVlQoNM9OkfSTetAgMBAAE";
+  "MIIBITANBgkqhkiG9w0BAQEFAAOCAQ4AMIIBCQKCAQByI-qCF0dd3RE07Sybyx1m4t5DEKI9MXGadf9FQBQGi7MuLqsreJojQgNSWhDY44Fs2-o5OuV1pAtfwBrvZRYKRUzsPF8ZXBaufeMkZakP1JMi9YCC7v2tIrbfC4Kc3JEeabKkJjKZXNVWmo_p6yO3lGDBm5-TUsoCaQMzOBzIkjjxofIdjG53kDEGvh_EPyr4l2gpUO6PDUC-l-l0iQJs0o_txqOlrK480CXtvHLibCbj7d-spU82pSXPsJR-L4j617MZD-gxpKgbpldpivaO-afDipLbNxgPa1zEm_xzJk1u9VbUzKy7OprNfRXPQAtOmFTVB1B4hSluYoKYzMoRAgMBAAE";
 const revocationLocations = [
   {
     location: "wss://relay.example.com",

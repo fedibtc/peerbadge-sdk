@@ -14,7 +14,7 @@ default = []
 sys-rng = []
 
 [dependencies]
-blind-rsa-signatures = "0.17.1"
+blind-rsa-signatures = "0.19.0"
 hex = "0.4.3"
 nostr = "0.44.2"
 serde = { version = "1", features = ["derive"] }
